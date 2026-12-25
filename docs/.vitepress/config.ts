@@ -28,8 +28,8 @@ export default defineConfig({
       {
         text: "Demos",
         items: [
-          { text: "React", link: `${base}demo/react/index.html`, target: "_blank" },
-          { text: "Vue", link: `${base}demo/vue/index.html`, target: "_blank" },
+          { text: "React", link: "/demo/react/index.html", target: "_blank" },
+          { text: "Vue", link: "/demo/vue/index.html", target: "_blank" },
         ],
       },
     ],
