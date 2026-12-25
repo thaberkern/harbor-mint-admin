@@ -1,0 +1,30 @@
+{
+  "name": "@harbor-mint/vue",
+  "version": "0.1.0",
+  "description": "Vue 3 components for the Harbor Mint admin theme.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "files": ["dist"],
+  "repository": { "type": "git", "url": "git+https://github.com/thaberkern/harbor-mint-admin.git", "directory": "packages/vue" },
+  "keywords": ["vue", "vue3", "admin", "components", "dark-mode"],
+  "publishConfig": { "access": "public" },
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "scripts": {
+    "build": "vite build && vue-tsc -p tsconfig.build.json",
+    "typecheck": "vue-tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": { "@harbor-mint/core": "0.1.0" },
+  "peerDependencies": { "vue": "^3.5.0" },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.2",
+    "@vue/test-utils": "^2.6.0",
+    "happy-dom": "^21.0.4",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "vue": "^3.5.48",
+    "vue-tsc": "^3.4.4"
+  }
+}

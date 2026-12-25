@@ -1,0 +1,24 @@
+{
+  "name": "@harbor-mint/core",
+  "version": "0.1.0",
+  "description": "Harbor Mint admin theme: CSS tokens, component styles, Tailwind 4 bridge and framework-free helpers.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": ["**/*.css"],
+  "files": ["dist"],
+  "repository": { "type": "git", "url": "git+https://github.com/thaberkern/harbor-mint-admin.git", "directory": "packages/core" },
+  "keywords": ["admin", "theme", "css", "design-tokens", "tailwindcss", "dark-mode"],
+  "publishConfig": { "access": "public" },
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./harbor-mint.css": "./dist/css/harbor-mint.css",
+    "./tokens.css": "./dist/css/tokens.css",
+    "./tailwind.css": "./dist/css/tailwind.css"
+  },
+  "scripts": {
+    "build": "node ../../scripts/clean.mjs dist && tsc -p tsconfig.json && node ../../scripts/copy-css.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": { "happy-dom": "^21.0.4", "typescript": "~5.9.3", "vitest": "^5.1.2" }
+}

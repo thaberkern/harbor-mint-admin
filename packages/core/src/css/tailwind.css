@@ -1,0 +1,55 @@
+/*
+ * Tailwind CSS 4 bridge. Import after "tailwindcss":
+ *
+ *   @import "tailwindcss";
+ *   @import "@harbor-mint/core/tailwind.css";
+ *
+ * Component styles go into the components layer, so utilities can override them.
+ */
+@import "./harbor-mint.css" layer(components);
+
+/* dark: follows data-theme, and the operating system when it is not set */
+@custom-variant dark {
+  &:where([data-theme="dark"], [data-theme="dark"] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-theme]), :root:not([data-theme]) *) {
+      @slot;
+    }
+  }
+}
+
+@theme inline {
+  --color-background: var(--hm-background);
+  --color-surface: var(--hm-surface);
+  --color-surface-2: var(--hm-surface-2);
+  --color-foreground: var(--hm-foreground);
+  --color-muted: var(--hm-muted);
+  --color-border: var(--hm-border);
+  --color-border-strong: var(--hm-border-strong);
+  --color-border-subtle: var(--hm-border-subtle);
+  --color-hover: var(--hm-hover);
+  --color-track: var(--hm-track);
+  --color-accent: var(--hm-accent);
+  --color-accent-fg: var(--hm-accent-fg);
+  --color-accent-strong: var(--hm-accent-strong);
+  --color-accent-soft: var(--hm-accent-soft);
+  --color-accent-text: var(--hm-accent-text);
+  --color-pos: var(--hm-pos);
+  --color-pos-soft: var(--hm-pos-soft);
+  --color-neg: var(--hm-neg);
+  --color-neg-soft: var(--hm-neg-soft);
+  --color-warn: var(--hm-warn);
+  --color-warn-soft: var(--hm-warn-soft);
+  --color-info: var(--hm-info);
+  --color-info-soft: var(--hm-info-soft);
+  --color-side: var(--hm-side);
+  --color-side-text: var(--hm-side-text);
+  --color-side-muted: var(--hm-side-muted);
+  --shadow-card: var(--hm-shadow-card);
+  --shadow-accent: var(--hm-shadow-accent);
+  --shadow-popover: var(--hm-shadow-popover);
+  --font-sans: var(--hm-font-sans);
+  --font-mono: var(--hm-font-mono);
+}

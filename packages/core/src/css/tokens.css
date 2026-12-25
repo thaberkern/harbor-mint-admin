@@ -1,0 +1,86 @@
+/*
+ * Harbor Mint design tokens.
+ *
+ * Every color holds its light and dark value in one place through light-dark().
+ * The mode follows the operating system. Set data-theme="light" or "dark" on <html>,
+ * or on any element, to fix it for that part of the page.
+ *
+ * The tokens are repeated on [data-theme] because build tools may replace light-dark()
+ * with variables that are resolved where the token is defined, not where it is used.
+ */
+:root,
+[data-theme] {
+  color-scheme: light dark;
+
+  /* Surfaces and text */
+  --hm-background: light-dark(#f5f7fa, #0a1322);
+  --hm-surface: light-dark(#ffffff, #0f1b2e);
+  --hm-surface-2: light-dark(#f7f9fb, #132036);
+  --hm-foreground: light-dark(#0f1b2d, #e7edf5);
+  --hm-muted: light-dark(#5f6b7e, #8a9ab2);
+  --hm-border: light-dark(#e4e8ee, #1c2a40);
+  --hm-border-strong: light-dark(#d3d9e2, #2a3a54);
+  --hm-border-subtle: light-dark(#eef1f5, #16233a);
+  --hm-hover: light-dark(rgb(15 27 45 / 0.05), rgb(255 255 255 / 0.06));
+  --hm-track: light-dark(#e6eaf0, #1a2942);
+  --hm-backdrop: light-dark(rgb(15 27 45 / 0.4), rgb(0 0 0 / 0.6));
+
+  /* Accent: mint is a fill with dark text. For text use --hm-accent-text. */
+  --hm-accent: #3ee6b0;
+  --hm-accent-fg: #062a1f;
+  --hm-accent-strong: light-dark(#2ccb98, #3ee6b0);
+  --hm-accent-soft: light-dark(#ddfbf0, rgb(62 230 176 / 0.14));
+  --hm-accent-text: light-dark(#0a7a58, #5ef0c2);
+  --hm-focus: light-dark(#0a7a58, #5ef0c2);
+
+  /* Status */
+  --hm-pos: light-dark(#08774f, #3ee6b0);
+  --hm-pos-soft: light-dark(#e3f8ef, rgb(62 230 176 / 0.12));
+  --hm-neg: light-dark(#c92a30, #ff7b7b);
+  --hm-neg-soft: light-dark(#fdecec, rgb(255 107 107 / 0.12));
+  --hm-neg-fg: light-dark(#ffffff, #2a0508);
+  --hm-warn: light-dark(#935300, #f0a43a);
+  --hm-warn-soft: light-dark(#fdf1dc, rgb(240 164 58 / 0.13));
+  --hm-info: light-dark(#2c5cc0, #8fb2fa);
+  --hm-info-soft: light-dark(#e8effc, rgb(110 155 245 / 0.14));
+
+  /* Sidebar in navy, identical text colors in both modes */
+  --hm-side: light-dark(#0b2545, #071020);
+  --hm-side-text: #ffffff;
+  --hm-side-muted: light-dark(#a9b8cc, #8a9ab2);
+  --hm-side-border: light-dark(#0b2545, #152238);
+  --hm-side-divider: rgb(255 255 255 / 0.1);
+  --hm-side-hover: rgb(255 255 255 / 0.06);
+  --hm-side-active: rgb(62 230 176 / 0.14);
+  --hm-side-active-text: #5ef0c2;
+
+  /* Charts: categorical slots, always used in this order */
+  --hm-series-1: light-dark(#14b886, #1fb98a);
+  --hm-series-2: light-dark(#ee7a3c, #dd7440);
+  --hm-series-3: light-dark(#3b6fd8, #6590ee);
+  --hm-chart-grid: light-dark(#eef1f5, #1c2a40);
+  --hm-chart-axis: light-dark(#667085, #8a9ab2);
+
+  /* Elevation */
+  --hm-shadow-card: 0 1px 2px light-dark(rgb(15 27 45 / 0.05), rgb(0 0 0 / 0.25));
+  --hm-shadow-accent: 0 1px 2px light-dark(rgb(10 122 88 / 0.18), transparent),
+    0 4px 12px -4px light-dark(rgb(44 203 152 / 0.45), rgb(62 230 176 / 0.4));
+  --hm-shadow-popover: 0 12px 32px -8px light-dark(rgb(15 27 45 / 0.22), rgb(0 0 0 / 0.6));
+
+  /* Shape and type */
+  --hm-radius-sm: 6px;
+  --hm-radius: 8px;
+  --hm-radius-lg: 16px;
+  --hm-control-height: 2.25rem;
+  --hm-sidebar-width: 15rem;
+  --hm-font-sans: "Geist Variable", Geist, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --hm-font-mono: "Geist Mono Variable", "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+}

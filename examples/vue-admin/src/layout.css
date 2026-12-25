@@ -1,0 +1,66 @@
+/* Page layout of this example. All component styles come from Harbor Mint. */
+.stack {
+  display: grid;
+  gap: 1.25rem;
+}
+.stack > * {
+  min-width: 0;
+}
+.narrow {
+  max-width: 42rem;
+}
+.form {
+  display: grid;
+  gap: 1rem;
+}
+.stats,
+.charts {
+  display: grid;
+  gap: 1.25rem;
+}
+.stats {
+  grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr));
+}
+.charts {
+  grid-template-columns: repeat(auto-fit, minmax(min(28rem, 100%), 1fr));
+}
+.section-title {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+.filters > input {
+  max-width: 18rem;
+}
+.filters > select {
+  max-width: 10rem;
+}
+.person {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.person strong {
+  display: block;
+  font-weight: 500;
+}
+.person small {
+  color: var(--hm-muted);
+  font-size: 0.75rem;
+}
+.account {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0 0.5rem;
+  font-size: 0.875rem;
+}
+.pages {
+  margin-top: 1rem;
+}

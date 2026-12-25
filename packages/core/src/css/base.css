@@ -1,0 +1,18 @@
+/* Page defaults. Components do not rely on a global reset. */
+body {
+  margin: 0;
+  background: var(--hm-background);
+  color: var(--hm-foreground);
+  font-family: var(--hm-font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--hm-accent-soft);
+}
+
+:where([class^="hm-"], [class*=" hm-"]),
+:where([class^="hm-"], [class*=" hm-"])::before,
+:where([class^="hm-"], [class*=" hm-"])::after {
+  box-sizing: border-box;
+}

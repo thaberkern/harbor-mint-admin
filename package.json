@@ -1,0 +1,19 @@
+{
+  "name": "harbor-mint-admin",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "workspaces": ["packages/*", "examples/react-admin", "examples/vue-admin", "docs"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "npm run build:packages && npm run build:examples",
+    "build:packages": "npm run build -w @harbor-mint/core && npm run build -w @harbor-mint/react && npm run build -w @harbor-mint/vue",
+    "build:examples": "npm run build -w react-admin && npm run build -w vue-admin",
+    "build:site": "npm run build && npm run build -w docs && node scripts/assemble-site.mjs",
+    "dev:react": "npm run dev -w react-admin",
+    "dev:vue": "npm run dev -w vue-admin",
+    "dev:docs": "npm run dev -w docs",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  }
+}
