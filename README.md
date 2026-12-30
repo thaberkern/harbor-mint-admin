@@ -28,9 +28,13 @@ Harbor Mint is a set of building blocks for admin pages and internal tools: a na
 | [`@harbor-mint/react`](packages/react) | Components for React 19 |
 | [`@harbor-mint/vue`](packages/vue) | Components for Vue 3.5 and later |
 
-> **Status:** Early version (0.1.0). The packages are not on npm yet, and names or props may still change.
+> **Status:** Early version (0.1.0). Names and props may still change.
 
 ## Usage
+
+```bash
+npm install @harbor-mint/core @harbor-mint/react   # or @harbor-mint/vue
+```
 
 ```tsx
 import "@harbor-mint/core/harbor-mint.css";

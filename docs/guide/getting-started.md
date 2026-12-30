@@ -8,8 +8,8 @@ Harbor Mint consists of three packages:
 | `@harbor-mint/react` | Components for React 19 |
 | `@harbor-mint/vue` | Components for Vue 3.5 and later |
 
-::: warning Not on npm yet
-The packages have not been published. Until then, clone the repository and work inside its workspace, or install tarballs created with `npm pack`.
+::: info Early version
+Names and props may still change before 1.0.
 :::
 
 ## Install
