@@ -8,6 +8,10 @@
   Admin theme with React and Vue components on shared CSS tokens.
 </p>
 
+<p align="center">
+  <a href="https://buymeacoffee.com/fantasticbits"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" /></a>
+</p>
+
 ![Overview page of the example app](docs/public/screenshot.jpg)
 
 Harbor Mint is a set of building blocks for admin pages and internal tools: a navy sidebar, quiet surfaces and mint as the only accent. It grew out of the interface of StockHarbor, a self-hosted portfolio tracker.
